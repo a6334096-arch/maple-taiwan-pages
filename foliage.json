@@ -1,43 +1,32 @@
 {
   "foliage": {
-    "fushoushan": {
-      "status": 2,
-      "summary": "福壽山農場官方公告表示園區正值賞楓佳期；公告未提供各賞楓區的葉色比例。",
-      "scope": "福壽山農場園區；公告未細分松廬、鴛鴦湖或樹種。",
-      "source": "福壽山農場｜受低溫造成樹葉寒害影響，2026蘋果採果樂提前結束",
-      "source_url": "https://www.fushoushan.com.tw/Outer/SystemInfo/386559304474784A70724D3D",
-      "reported_at": "2026-11-20",
-      "checked_at": "2026-11-29T00:01:00.107712+00:00"
-    },
-    "danongdafu": null,
-    "alishan": null,
-    "basianshan": null,
-    "shanlinxi": null,
-    "maple-valley": null,
-    "jiaobanshan": null,
-    "dongyanshan": null,
-    "taipei-aowanda": null,
-    "wuling": null,
-    "aowanda": null,
-    "qingjing": null,
-    "shimen": null,
-    "manyueyuan": null,
-    "lalashan": null,
-    "xiakelo": null,
-    "taipingshan": null,
     "guguan": null,
-    "yuanzui": null,
-    "manabang": null,
-    "hongye-park": null,
-    "gongbei": null,
-    "daxueshan": null,
     "xiuluan": null,
     "dongshi-forest": null,
-    "smangus": null,
-    "huisun": null,
-    "lijia-maple": null,
-    "beichatianshan": null,
+    "dongyanshan": null,
+    "qingjing": null,
+    "taipei-aowanda": null,
+    "yuanzui": null,
+    "xiakelo": null,
+    "shimen": null,
+    "manabang": null,
+    "taipingshan": null,
     "fengshuhu": null,
+    "hongye-park": null,
+    "alishan": null,
+    "huisun": null,
+    "beichatianshan": null,
+    "shanlinxi": null,
+    "manyueyuan": null,
+    "gongbei": null,
+    "basianshan": null,
+    "maple-valley": null,
+    "lalashan": null,
+    "aowanda": null,
+    "lijia-maple": null,
+    "smangus": null,
+    "danongdafu": null,
+    "jiaobanshan": null,
     "taipingshan-beech": {
       "status": 1,
       "summary": "官方頁面表示，太平山台灣山毛櫸的葉片已逐漸轉為金黃，步道景觀可見金黃色葉片與部分落葉。",
@@ -46,17 +35,28 @@
       "source_url": "https://tps.forest.gov.tw/TPSWeb/wSite/ct?ctNode=244&mp=1&xItem=4101",
       "reported_at": "2026-09-22",
       "checked_at": "2026-10-09T00:02:10.202Z"
-    }
+    },
+    "wuling": null,
+    "fushoushan": {
+      "status": 2,
+      "summary": "福壽山農場官方公告表示園區正值賞楓佳期；公告未提供各賞楓區的葉色比例。",
+      "scope": "福壽山農場園區；公告未細分松廬、鴛鴦湖或樹種。",
+      "source": "福壽山農場｜受低溫造成樹葉寒害影響，2026蘋果採果樂提前結束",
+      "source_url": "https://www.fushoushan.com.tw/Outer/SystemInfo/386559304474784A70724D3D",
+      "reported_at": "2026-11-20",
+      "checked_at": "2026-11-30T00:05:49.766464+00:00"
+    },
+    "daxueshan": null
   },
   "sync": {
-    "run_id": "06a6e1db-b2cd-4726-84e9-f8d2391d78b2",
-    "attempted_at": "2026-11-29T00:01:12.631Z",
+    "run_id": "ff135723-a1ac-4c10-acf1-8f2c5deb4fd5",
+    "attempted_at": "2026-11-30T00:06:12.494Z",
     "successful_sources": 15,
     "failed_sources": 16,
     "checks": {
       "taipingshan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "fengshuhu": {
         "status": "failed",
@@ -68,7 +68,7 @@
       },
       "manyueyuan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "xiuluan": {
         "status": "failed",
@@ -76,15 +76,15 @@
       },
       "smangus": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "xiakelo": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "dongyanshan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "jiaobanshan": {
         "status": "failed",
@@ -96,7 +96,7 @@
       },
       "lalashan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "taipei-aowanda": {
         "status": "failed",
@@ -112,7 +112,7 @@
       },
       "aowanda": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "shanlinxi": {
         "status": "failed",
@@ -120,7 +120,7 @@
       },
       "wuling": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "dongshi-forest": {
         "status": "failed",
@@ -136,11 +136,11 @@
       },
       "daxueshan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "yuanzui": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "guguan": {
         "status": "failed",
@@ -148,7 +148,7 @@
       },
       "basianshan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "manabang": {
         "status": "failed",
@@ -168,7 +168,7 @@
       },
       "danongdafu": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       },
       "taipingshan-beech": {
         "status": "failed",
@@ -176,7 +176,7 @@
       },
       "beichatianshan": {
         "status": "success",
-        "message": "2026-11-29已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
+        "message": "2026-11-30已查核可讀取的官方最新公告列表及官方搜尋；未找到較新且具公告／觀測日期、明確葉況及範圍的合格紀錄，保留原資料。"
       }
     }
   }
